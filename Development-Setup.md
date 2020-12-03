@@ -12,7 +12,7 @@
 
 ## Clone Repository
 - Either in terminal: `git clone https://github.com/adamjberg/engram.git`
-- Or via Github for Desktop
+- Or via Open with GitHub Desktop (After clicking green "Code" button here https://github.com/adamjberg/engram)
 
 ## Open engram folder in VS Code
 

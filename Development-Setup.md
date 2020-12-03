@@ -11,7 +11,8 @@
 - Enter `mongodb://localhost:27017` as connection string and connect to confirm database is running in background
 
 ## Clone Repository
-`git clone https://github.com/adamjberg/engram.git`
+- Either in terminal: `git clone https://github.com/adamjberg/engram.git`
+- Or via Github for Desktop
 
 ## Open engram folder in VS Code
 

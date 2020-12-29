@@ -19,8 +19,14 @@
 ## Backend
 
 ### Create .env file in be/ folder
-- Enter `DB_URL=mongodb://localhost:27017` on the first line and save file
-- This tells the application to connect to your local database
+
+```
+# This tells the application to connect to your local database
+DB_URL=mongodb://localhost:27017
+
+# This is the secret used to encrypt the json web token
+JWT_SECRET={random string of characters}
+```
 
 ### Install Backend Dependencies
 - Inside VS Code Terminal `cd be`
